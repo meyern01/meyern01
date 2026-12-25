@@ -39,7 +39,17 @@ Nácar y el panel financiero son conceptos del estudio y pronto estarán en lín
 - **Sistemas** de reservas, pedidos y punto de venta, con portales y paneles.
 - **Apps** para Android, hechas a la medida.
 
-Con Next.js, React, TypeScript, Flutter, Supabase, PostgreSQL y GSAP.
+## Nuestro stack
+
+| Para | Usamos |
+|---|---|
+| **Páginas y sistemas** | Next.js, React, TypeScript, Tailwind CSS, Vite |
+| **Movimiento y 3D** | GSAP, Lenis, Framer Motion, Blender |
+| **Apps** | Flutter, Dart, Kotlin, React Native, Expo |
+| **Servidor** | Node.js, Deno, Supabase Edge Functions |
+| **Datos** | PostgreSQL, Supabase, SQLite, reglas de acceso por usuario (RLS) |
+| **Conexiones** | WhatsApp Cloud API, Resend, códigos QR, documentos PDF |
+| **Publicación** | Vercel, GitHub Actions, Cloudflare |
 
 ## ¿Tienes un proyecto?
 
