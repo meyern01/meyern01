@@ -2,13 +2,24 @@
 
 <br>
 
-Soy **Alfonso Méndez**, fundador de [Kodiak](https://getkodiak.dev). Desde Monterrey diseñamos y programamos páginas, sistemas y apps para negocios, y los dejamos publicados y funcionando. Esto es lo que hemos hecho.
+Soy **Alfonso Méndez**, desarrollador full-stack y fundador de [Kodiak](https://getkodiak.dev). Diseño y programo páginas, sistemas y apps para negocios, y los dejo publicados y funcionando.
 
 <p align="center">
 <a href="https://getkodiak.dev"><img src="img/b-kodiak.png" height="46" alt="Conoce Kodiak"></a>
 &nbsp;
 <a href="https://wa.me/528211172257?text=Hola%20Alfonso%2C%20vi%20tu%20GitHub%20y%20quiero%20platicar%20de%20un%20proyecto."><img src="img/b-whatsapp.png" height="46" alt="Mándame un WhatsApp"></a>
 </p>
+
+## Sobre mí
+
+Tengo 26 años y soy ingeniero en desarrollo de software y redes por la Universidad del Valle de México (UVM). Trabajo desde Monterrey.
+
+Me encargo del proyecto completo, y mi formación se nota en cada parte:
+
+- **Desarrollo full-stack:** la página que ve el cliente, el sistema que hay detrás y la base de datos.
+- **Experiencia de usuario (UX), con certificación:** que cualquiera entienda qué hacer sin que le expliquen, sobre todo desde el celular.
+- **Ciberseguridad, con certificación:** cada quien ve sólo lo que le toca, y esa regla vive en la base de datos, no sólo en la pantalla.
+- **Redes:** entiendo lo que pasa entre el servidor y el teléfono del cliente, no sólo el código.
 
 ## Nuestro trabajo
 
@@ -60,6 +71,6 @@ Cuéntamelo en [getkodiak.dev](https://getkodiak.dev), por [LinkedIn](https://ww
 
 <br>
 
-I'm Alfonso Méndez, founder of [Kodiak](https://getkodiak.dev/en), a studio in Monterrey, Mexico. We design, build and launch websites, business systems and apps. Have a project in mind? Write to [contacto@getkodiak.dev](mailto:contacto@getkodiak.dev).
+I'm Alfonso Méndez, a full-stack developer and the founder of [Kodiak](https://getkodiak.dev/en), a studio in Monterrey, Mexico. I hold an engineering degree in software development and networks from UVM, plus certifications in UX and cybersecurity. I design, build and launch websites, business systems and apps. Have a project in mind? Write to [contacto@getkodiak.dev](mailto:contacto@getkodiak.dev).
 
 </details>
