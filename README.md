@@ -30,6 +30,7 @@ Me encargo del proyecto completo, y mi formación se nota en cada parte:
 <a href="https://github.com/meyern01/alska"><img src="img/v-alska.webp" width="100%" alt="Alska: nuestra app para Android que dice cuánto puedes gastar hoy"></a>
 <a href="https://github.com/meyern01/barberia-booking-saas"><img src="img/v-barberia.webp" width="49%" alt="Barbería Fonseca: una barbería que se agenda sola, con panel por barbero"></a>
 <a href="https://github.com/meyern01/el-mezquite-pos"><img src="img/v-el-mezquite.webp" width="49%" alt="El Mezquite: del celular del cliente a la cocina, sin perder un pedido"></a>
+<a href="https://github.com/meyern01/lattice-app"><img src="img/v-lattice.webp" width="100%" alt="Lattice: nuestra app de gimnasio para Android, donde cada serie enciende un músculo"></a>
 </p>
 
 Toca cualquiera para ver cómo funciona. Bruma y Dossel son proyectos reales con otro nombre, para cuidar los datos de sus dueños.
@@ -37,12 +38,10 @@ Toca cualquiera para ver cómo funciona. Bruma y Dossel son proyectos reales con
 ## Más de Kodiak
 
 <p align="center">
-<img src="img/v-nacar.webp" width="32%" alt="Nácar: concepto de página para un consultorio dental">
-<img src="img/v-finanzas.webp" width="32%" alt="Panel financiero: concepto para personas y empresas">
-<a href="https://mis-gastos-eta-green.vercel.app"><img src="img/v-gastos.webp" width="32%" alt="Mis gastos: calendario de suscripciones y servicios"></a>
+<a href="https://nacar.getkodiak.dev"><img src="img/v-nacar.webp" width="100%" alt="Nácar: página de un consultorio dental donde sabes qué tienes y cuánto cuesta antes de ir"></a>
 </p>
 
-Nácar y el panel financiero son conceptos del estudio y pronto estarán en línea. [Mis gastos](https://mis-gastos-eta-green.vercel.app) ya se puede usar, sin cuenta.
+Nácar es un concepto del estudio: inventamos el consultorio, sus doctores y sus precios. Ya puedes [recorrerlo en línea](https://nacar.getkodiak.dev).
 
 ## Lo que hacemos
 
