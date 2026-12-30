@@ -38,7 +38,7 @@ Toca cualquiera para ver cómo funciona. Bruma y Dossel son proyectos reales con
 ## Más de Kodiak
 
 <p align="center">
-<a href="https://nacar.getkodiak.dev"><img src="img/v-nacar.webp" width="100%" alt="Nácar: página de un consultorio dental donde sabes qué tienes y cuánto cuesta antes de ir"></a>
+<a href="https://nacar.getkodiak.dev"><img src="img/v-nacar-2.webp" width="100%" alt="Nácar: página de un consultorio dental donde sabes qué tienes y cuánto cuesta antes de ir"></a>
 </p>
 
 Nácar es un concepto del estudio: inventamos el consultorio, sus doctores y sus precios. Ya puedes [recorrerlo en línea](https://nacar.getkodiak.dev).
